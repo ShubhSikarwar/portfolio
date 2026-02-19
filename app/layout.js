@@ -2,6 +2,8 @@ import { Outfit } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/SmoothScroll";
 import Loader from "@/components/Loader";
+import Background3D from "@/components/Background3D";
+import Cursor from "@/components/Cursor";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -18,6 +20,8 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={outfit.variable}>
         <Loader />
+        <Cursor />
+        <Background3D />
         <SmoothScroll>
           {children}
         </SmoothScroll>
